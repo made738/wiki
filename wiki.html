@@ -1,0 +1,188 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>History of Japan - Wikipedia</title>
+  <link rel="icon" type="image/png" href="wi.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0 auto;
+      max-width: 1200px;
+      background: url('back.jpg') no-repeat center center fixed;
+      background-size: cover;
+      padding: 20px;
+      color: #202122;
+    }
+    header {
+      background: #fff;
+      padding: 10px 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 24px;
+      margin: 0;
+    }
+    nav {
+      background: #e9ecef;
+      padding: 10px 20px;
+      font-size: 14px;
+      margin-bottom: 20px;
+      /* Menambahkan flex-wrap agar rapi saat di mobile */
+      display: flex;
+      flex-wrap: wrap;
+    }
+    nav a {
+      margin-right: 10px;
+      text-decoration: none;
+      color: #0645ad;
+      /* Menambahkan spasi bawah jika ter-wrap */
+      margin-bottom: 5px;
+    }
+    .logo {
+      display: block;
+      margin: 20px auto;
+      width: 200px;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+    aside {
+      width: 250px;
+      background: #e9ecef;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      /* Menambahkan flex-shrink agar tidak 'memaksa' di layout flex */
+      flex-shrink: 0;
+    }
+    aside h2 {
+      font-size: 16px;
+    }
+    aside ul {
+      list-style: none;
+      padding: 0;
+    }
+    aside ul li {
+      margin-bottom: 5px;
+    }
+    aside ul li a {
+      text-decoration: none;
+      color: #0645ad;
+    }
+    main {
+      flex: 1;
+      background: #e9ecef;
+      padding: 20px;
+      border-radius: 5px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      /* Mencegah konten 'kabur' */
+      min-width: 0;
+    }
+    section img {
+      float: right;
+      margin: 0 0 10px 20px;
+      max-width: 200px;
+      height: auto; /* Menjaga rasio aspek gambar */
+    }
+    h2 {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+    /* Mengubah H1 di dalam main agar konsisten */
+    main h1 {
+        font-size: 1.8em;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 5px;
+    }
+    small {
+      display: block;
+      font-size: 13px;
+      color: #555;
+    }
+
+    /* ======================================== */
+    /* == INI ADALAH BAGIAN UNTUK RESPONSIVE == */
+    /* ======================================== */
+    @media (max-width: 768px) {
+      body {
+        /* Mengurangi padding di layar kecil */
+        padding: 10px;
+      }
+      .container {
+        /* Mengubah layout flex dari menyamping (row) menjadi ke bawah (column) */
+        flex-direction: column;
+      }
+      aside {
+        /* Menghapus lebar tetap, biarkan 100% */
+        width: auto;
+        /* Menambah spasi bawah agar tidak menempel dengan main content */
+        margin-bottom: 20px;
+      }
+      section img {
+        /* Menghapus float di mobile */
+        float: none;
+        /* Membuat gambar menjadi block agar bisa di-margin auto */
+        display: block;
+        /* Gambar responsive, 100% dari kontainer */
+        max-width: 100%;
+        /* Memberi spasi dan menengahkan gambar */
+        margin: 15px auto;
+      }
+      header h1 {
+        font-size: 20px;
+      }
+      .logo {
+        width: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1> Author @madessudiana | History of Japan</h1>
+  </header>
+
+  <img src="wiki.png" class="logo" alt="Wikipedia Logo">
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="#Read">Read</a>
+    <a href="#Edit">Edit</a>
+    <a href="#View History">View History</a>
+    <a href="#Tools">Tools</a>
+  </nav>
+
+  <div class="container">
+    <aside>
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#prehistoric">Prehistoric Japan</a></li>
+        <li><a href="#classical">Classical Japan</a></li>
+        <li><a href="#feudal">Feudal Japan</a></li>
+        <li><a href="#modern">Modern Japan</a></li>
+      </ul>
+    </aside>
+    <main>
+
+      <section id="prehistoric">
+        <h2>History Of Japan</h2>
+        <img src="history.jpg" alt="Part of a series on the History of Japan">
+        <p>The first human inhabitants of the Japanese archipelago have been traced to the Paleolithic, around 38-39,000 years ago. The Jomon Period in the first millenium BC when new inventions were introduced from Asia. During this period, the first known written reference to Japan was recorded in the Chinese Book of Han in the first century AD.</p>
+        <p>Around the 3rd century BC, the Yayoi people from the continent immigrated to the Japanese archipelago and introduced iron technology and agricurtural civilization. Because they had an agricurtural iron technology civilization, the population of the Yayoi began to grow rapidly and ultimately overwhelmed the Jomon People, natives of the Japanese archipelago who were gradually unified under a centralized goverment, nominally controlled by the Emperor of Japan.The Imperial dynasty established at Hein-kyo (modern Kyoto), marking the beginning of the Heian period, which lasted until 1185. The Heian period is considered a golden age of clasical Japanese culture. Japanese religius life from this time and onwards was a mix of native Shinto practices and Buddhism.</p>
+      </section>
+
+      <h2>Prehistoric and ancient Japan</h2>
+      
+      <section>
+        <h2>Paleolithic period</h2>
+        <img src="Japan_glaciation.jpg" alt="Japan at the Last Glacial maximum in the late pleistocene about 20,000 years ago">
+        <p>Hunter-gatherers arrived in Japan Paleolithic times, with the oldest ovidence dating back to around 38-40,000 years ago. Little evidence of their presence remains, as Japan's acidic soils tend to degrade bone remains. However, the discovery of unique edge-ground axes in Japan dated to over 30,000 years ago may be evidence of the first Homo sapiens in Japan. Early humans likely arrived in Japan by sea on watercraft. Evidence of human habitation has been dated to 32,000 years ago in Okinawa's Yamashita Cave. Evidence has been found suggesting that Japan's Paleolithic inhabitants interacted with and butchered now extinct megafauna, including the elephant Palaeoloxodon naumanni, and the giant deer Sinomegaceros yabei.</p>
+        <p>The Jomon period (10,000 – 300 BCE) saw hunter-gatherers develop a unique culture, while the Yayoi period (300 BCE – 300 CE) introduced wet-rice agriculture and metalworking. </p>
+      </section>
+        
+      <section>
+        <h2>Jōmon period</h2>
+        <img src="jomon.jpg" alt="Recontruction of a Jōmon family">
+        <p>The jomon period of prehistoric Japan spans from roughly 13,000 BC to about 1000 BC. Japan was inhabited by a predominantly hunter-gatherer culture that reached a considerable degree of sedentism and cultural complexity. The name Jōmon, meaning "cord-marked", was first applied by American scholar Edward S. Morse, who discovered shards of pottery in 1877. This is a technique where a potter would roll clay into the shape of a rope, coil it upwards until it formed
